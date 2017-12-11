@@ -4,7 +4,7 @@
 - může prohlížet uživatele, filmové stránky a diskuzní vlákna
 - nemůže hodnotit nebo nijak upravovat filmy
 
-## Běžný (Přihlášený) uživatel
+## Běžný (přihlášený) uživatel
 - jakmile se uživatel přihlásí
 - může upravovat filmové stránky a komentovat v diskuzním fóru
 
