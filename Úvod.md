@@ -8,6 +8,7 @@ Lineárně nezávislí
 * Michal Šráček
 * Jan Suroviak
 * Jiří Filip
+* Anton Kozinov
 
 ## Informační systém
 * zpracováváme systém pro hodnocení stránek, kde je možné "zadarmo" zhlédnout filmy nebo seriály
