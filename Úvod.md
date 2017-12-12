@@ -6,7 +6,7 @@ Lineárně nezávislí
 ## Členové
 * Adam Spivák
 * Michal Šráček
-* Jan Suroviak
+* Ján Suroviak
 * Jiří Filip
 * Anton Kozinov
 
