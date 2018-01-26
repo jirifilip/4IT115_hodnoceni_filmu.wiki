@@ -2,11 +2,10 @@
 
 ## Vyhledání stránky
 
-![](https://i.imgur.com/dd04oPI.png)
-
+![](https://i.imgur.com/sNbpqOr.jpg)
 ## Hodnocení stránky
 
-![](https://i.imgur.com/RghjDXz.png)
+![](https://imgur.com/hLCuRFo.jpg)
 
 ## Registrace uživatele
 
