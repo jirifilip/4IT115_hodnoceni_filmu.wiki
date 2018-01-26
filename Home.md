@@ -5,7 +5,7 @@
 * Detail use caseů - detailně popsat všechny v modelu
 * Specifikace use case
 * Class diagram
-* BPMN, EPC
+* BPMN
 * wireframe - Axure
 
 13. týden - obhájení návrhu
