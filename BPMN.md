@@ -10,8 +10,8 @@
 
 ## Registrace uživatele
 
-![](https://i.imgur.com/pSLe9Bt.png)
+![](https://imgur.com/a/2QGHh)
 
 ## Přihlášení uživatele
 
-![](https://i.imgur.com/lWu5BXM.png)
+![](https://imgur.com/9A4N0Vg)
