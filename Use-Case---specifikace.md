@@ -1,6 +1,6 @@
 # UC1 - UC4
 
-![](https://i.imgur.com/vkkk2gr.png)
+![](https://imgur.com/SGxUktG.png)
 
 ***
 
