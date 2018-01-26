@@ -10,7 +10,7 @@
 
 ## Registrace uživatele
 
-![](https://imgur.com/a/2QGHh.png)
+![](https://i.imgur.com/tlahVK2.png)
 
 ## Přihlášení uživatele
 
